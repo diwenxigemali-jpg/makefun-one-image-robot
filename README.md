@@ -24,4 +24,4 @@ MIT licensed.
 ![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/diwenxigemali-jpg/makefun-one-image-robot/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/diwenxigemali-jpg/makefun-one-image-robot/reward.svg)
 
-Bounty: https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
+[Bounty](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
