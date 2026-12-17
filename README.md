@@ -19,3 +19,9 @@ python3 main.py   # writes robot.png (1024x1024)
 - `robot.png` — 1024x1024 PNG, under 1 MiB
 
 MIT licensed.
+
+![badge](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)
+![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/diwenxigemali-jpg/makefun-one-image-robot/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/diwenxigemali-jpg/makefun-one-image-robot/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
